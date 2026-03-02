@@ -1,0 +1,170 @@
+---
+---
+
+<section id="testimonios" class="section testimonials">
+  <div class="container">
+    <h2 class="section-title">Lo Que Dicen Nuestros Pacientes</h2>
+    <p class="section-subtitle">Miles de personas confían en nosotros para su salud</p>
+    
+    <div class="testimonials-grid">
+      <article class="testimonial-card">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p class="testimonial-text">"Increíble servicio. Pude consultar con un cardiólogo en menos de 10 minutos. La plataforma es muy fácil de usar y el médico fue muy profesional."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">MG</div>
+          <div class="author-info">
+            <strong>María González</strong>
+            <span>Ciudad de México</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p class="testimonial-text">"Como madre de familia, este servicio me ha salvado muchas veces. Poder consultar al pediatra desde casa es invaluable, especialmente de noche."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">AR</div>
+          <div class="author-info">
+            <strong>Ana Rodríguez</strong>
+            <span>Guadalajara</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p class="testimonial-text">"Excelente atención. Los médicos son muy profesionales y el seguimiento que hacen es impecable. Además, ahorro tiempo y dinero en traslados."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">JL</div>
+          <div class="author-info">
+            <strong>Juan López</strong>
+            <span>Monterrey</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="trust-badges">
+      <div class="badge">
+        <strong>4.9/5</strong>
+        <span>Calificación Promedio</span>
+      </div>
+      <div class="badge">
+        <strong>98%</strong>
+        <span>Satisfacción del Cliente</span>
+      </div>
+      <div class="badge">
+        <strong>15 min</strong>
+        <span>Tiempo de Espera Promedio</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .testimonials {
+    background: var(--color-bg-light);
+  }
+
+  .section-title {
+    text-align: center;
+    color: var(--color-text);
+  }
+
+  .section-subtitle {
+    text-align: center;
+    color: var(--color-text-light);
+    font-size: 1.25rem;
+    margin-bottom: var(--spacing-xl);
+  }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-xl);
+  }
+
+  .testimonial-card {
+    background: white;
+    padding: var(--spacing-md);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .stars {
+    font-size: 1.25rem;
+    margin-bottom: var(--spacing-sm);
+  }
+
+  .testimonial-text {
+    color: var(--color-text-light);
+    margin-bottom: var(--spacing-md);
+    font-style: italic;
+  }
+
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+  }
+
+  .author-avatar {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+  }
+
+  .author-info {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .author-info strong {
+    color: var(--color-text);
+  }
+
+  .author-info span {
+    color: var(--color-text-light);
+    font-size: 0.9rem;
+  }
+
+  .trust-badges {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-md);
+    background: white;
+    padding: var(--spacing-md);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .badge {
+    text-align: center;
+    padding: var(--spacing-sm);
+  }
+
+  .badge strong {
+    display: block;
+    font-size: 2rem;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-xs);
+  }
+
+  .badge span {
+    color: var(--color-text-light);
+    font-size: 0.9rem;
+  }
+
+  @media (max-width: 768px) {
+    .testimonials-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

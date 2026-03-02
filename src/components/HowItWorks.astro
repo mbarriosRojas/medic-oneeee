@@ -1,0 +1,150 @@
+---
+---
+
+<section id="como-funciona" class="section how-it-works">
+  <div class="container">
+    <h2 class="section-title">Cómo Funciona</h2>
+    <p class="section-subtitle">Tres simples pasos para cuidar tu salud</p>
+    
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-number">1</div>
+        <h3>Regístrate</h3>
+        <p>Crea tu cuenta en menos de 2 minutos. Completa tu perfil médico de forma segura y confidencial.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">2</div>
+        <h3>Elige tu Médico</h3>
+        <p>Selecciona el especialista que necesitas. Revisa perfiles, especialidades y disponibilidad en tiempo real.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">3</div>
+        <h3>Consulta Online</h3>
+        <p>Conéctate por videollamada desde cualquier dispositivo. Recibe diagnóstico y tratamiento inmediato.</p>
+      </div>
+    </div>
+
+    <div class="features-highlight">
+      <div class="feature">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="24" cy="24" r="24" fill="#0066cc" opacity="0.1"/>
+          <path d="M16 24l6 6 10-12" stroke="#0066cc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Seguridad garantizada</span>
+      </div>
+      <div class="feature">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="24" cy="24" r="24" fill="#0066cc" opacity="0.1"/>
+          <path d="M16 24l6 6 10-12" stroke="#0066cc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Datos encriptados</span>
+      </div>
+      <div class="feature">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="24" cy="24" r="24" fill="#0066cc" opacity="0.1"/>
+          <path d="M16 24l6 6 10-12" stroke="#0066cc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Médicos certificados</span>
+      </div>
+      <div class="feature">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="24" cy="24" r="24" fill="#0066cc" opacity="0.1"/>
+          <path d="M16 24l6 6 10-12" stroke="#0066cc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Soporte 24/7</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .how-it-works {
+    background: white;
+  }
+
+  .section-title {
+    text-align: center;
+    color: var(--color-text);
+  }
+
+  .section-subtitle {
+    text-align: center;
+    color: var(--color-text-light);
+    font-size: 1.25rem;
+    margin-bottom: var(--spacing-xl);
+  }
+
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+  }
+
+  .step {
+    text-align: center;
+    padding: var(--spacing-md);
+  }
+
+  .step-number {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0 auto var(--spacing-md);
+    box-shadow: var(--shadow-md);
+  }
+
+  .step h3 {
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-text);
+  }
+
+  .step p {
+    color: var(--color-text-light);
+  }
+
+  .features-highlight {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-md);
+    background: var(--color-bg-light);
+    padding: var(--spacing-md);
+    border-radius: var(--border-radius);
+  }
+
+  .feature {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+  }
+
+  .feature svg {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+  }
+
+  .feature span {
+    font-weight: 600;
+    color: var(--color-text);
+  }
+
+  @media (max-width: 768px) {
+    .steps-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .features-highlight {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

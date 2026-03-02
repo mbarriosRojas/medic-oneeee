@@ -1,0 +1,140 @@
+---
+---
+
+<section id="servicios" class="section services">
+  <div class="container">
+    <h2 class="section-title">Nuestros Servicios</h2>
+    <p class="section-subtitle">Atención médica integral adaptada a tus necesidades</p>
+    
+    <div class="services-grid">
+      <article class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="32" cy="32" r="32" fill="#e3f2fd"/>
+            <path d="M32 20v24M20 32h24" stroke="#0066cc" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Consultas Médicas Online</h3>
+        <p>Videoconsultas en tiempo real con médicos certificados. Diagnósticos precisos y tratamientos personalizados.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="32" cy="32" r="32" fill="#e8f5e9"/>
+            <path d="M22 35l8 8 12-16" stroke="#00c896" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3>Recetas Electrónicas</h3>
+        <p>Recibe tus recetas médicas digitalmente. Envío directo a tu farmacia de confianza.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="32" cy="32" r="32" fill="#fff3e0"/>
+            <circle cx="32" cy="28" r="8" stroke="#ff9800" stroke-width="3"/>
+            <path d="M20 48c0-6.627 5.373-12 12-12s12 5.373 12 12" stroke="#ff9800" stroke-width="3"/>
+          </svg>
+        </div>
+        <h3>Especialistas</h3>
+        <p>Acceso a más de 30 especialidades médicas. Desde cardiología hasta dermatología.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="32" cy="32" r="32" fill="#fce4ec"/>
+            <circle cx="32" cy="32" r="12" stroke="#e91e63" stroke-width="3"/>
+            <path d="M32 20v-6M32 50v-6M50 32h-6M20 32h-6" stroke="#e91e63" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Monitoreo de Salud</h3>
+        <p>Seguimiento continuo de tus signos vitales y condiciones crónicas. Alertas en tiempo real.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="32" cy="32" r="32" fill="#f3e5f5"/>
+            <rect x="22" y="18" width="20" height="28" rx="2" stroke="#9c27b0" stroke-width="3"/>
+            <path d="M28 26h8M28 32h8M28 38h4" stroke="#9c27b0" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Historial Médico Digital</h3>
+        <p>Tu historial médico completo en un solo lugar, accesible cuando lo necesites.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="32" cy="32" r="32" fill="#e0f7fa"/>
+            <path d="M32 18v28M18 32h28" stroke="#00bcd4" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="32" cy="32" r="6" fill="#00bcd4"/>
+          </svg>
+        </div>
+        <h3>Urgencias 24/7</h3>
+        <p>Atención médica de urgencia disponible las 24 horas, los 7 días de la semana.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+  .services {
+    background: var(--color-bg-light);
+  }
+
+  .section-title {
+    text-align: center;
+    color: var(--color-text);
+  }
+
+  .section-subtitle {
+    text-align: center;
+    color: var(--color-text-light);
+    font-size: 1.25rem;
+    margin-bottom: var(--spacing-lg);
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-lg);
+  }
+
+  .service-card {
+    background: white;
+    padding: var(--spacing-md);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+  }
+
+  .service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .service-icon {
+    width: 64px;
+    height: 64px;
+    margin-bottom: var(--spacing-sm);
+  }
+
+  .service-card h3 {
+    color: var(--color-text);
+    margin-bottom: var(--spacing-sm);
+  }
+
+  .service-card p {
+    color: var(--color-text-light);
+  }
+
+  @media (max-width: 768px) {
+    .services-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
